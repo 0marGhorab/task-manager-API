@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Learn Express.js basics",
+    "description": "Watch tutorials and build a small CRUD API",
+    "status": "done"
+  },
+  {
+    "id": 2,
+    "title": "Practice using middleware",
+    "description": "Add logger and error-handling middlewares",
+    "status": "pending"
+  },
+  {
+    "id": 3,
+    "title": "Implement file persistence",
+    "description": "Save and load tasks from JSON file using fs module",
+    "status": "in-progress"
+  }
+]
